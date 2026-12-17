@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "year": 1975,
+    "genre": "Rock",
+    "album": "A Night at the Opera",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 2,
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "year": 1971,
+    "genre": "Pop",
+    "album": "Imagine",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 3,
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "year": 1983,
+    "genre": "Pop",
+    "album": "Thriller",
+    "country": "USA"
+  },
+  {
+    "id": 4,
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "year": 1991,
+    "genre": "Grunge",
+    "album": "Nevermind",
+    "country": "USA"
+  },
+  {
+    "id": 5,
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "year": 1977,
+    "genre": "Rock",
+    "album": "Hotel California",
+    "country": "USA"
+  },
+  {
+    "id": 6,
+    "title": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "genre": "Folk rock",
+    "album": "Highway 61 Revisited",
+    "country": "USA"
+  },
+  {
+    "id": 7,
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "year": 1968,
+    "genre": "Rock",
+    "album": "Hey Jude (kislemez)",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 8,
+    "title": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "year": 1971,
+    "genre": "Rock",
+    "album": "Led Zeppelin IV",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 9,
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "year": 1988,
+    "genre": "Hard rock",
+    "album": "Appetite for Destruction",
+    "country": "USA"
+  },
+  {
+    "id": 10,
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "year": 1983,
+    "genre": "Pop",
+    "album": "Thriller",
+    "country": "USA"
+  },
+  {
+    "id": 11,
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "year": 1970,
+    "genre": "Rock",
+    "album": "Let It Be",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 12,
+    "title": "Yesterday",
+    "artist": "The Beatles",
+    "year": 1965,
+    "genre": "Pop",
+    "album": "Help!",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 13,
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "year": 1967,
+    "genre": "Jazz",
+    "album": "What a Wonderful World",
+    "country": "USA"
+  },
+  {
+    "id": 14,
+    "title": "Respect",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "genre": "Soul",
+    "album": "I Never Loved a Man the Way I Love You",
+    "country": "USA"
+  },
+  {
+    "id": 15,
+    "title": "(I Can't Get No) Satisfaction",
+    "artist": "The Rolling Stones",
+    "year": 1965,
+    "genre": "Rock",
+    "album": "Out of Our Heads",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 16,
+    "title": "Johnny B. Goode",
+    "artist": "Chuck Berry",
+    "year": 1958,
+    "genre": "Rock and roll",
+    "album": "Chuck Berry Is on Top",
+    "country": "USA"
+  },
+  {
+    "id": 17,
+    "title": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "year": 1966,
+    "genre": "Pop",
+    "album": "Smiley Smile",
+    "country": "USA"
+  },
+  {
+    "id": 18,
+    "title": "Purple Haze",
+    "artist": "The Jimi Hendrix Experience",
+    "year": 1967,
+    "genre": "Rock",
+    "album": "Are You Experienced",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 19,
+    "title": "Superstition",
+    "artist": "Stevie Wonder",
+    "year": 1972,
+    "genre": "Funk",
+    "album": "Talking Book",
+    "country": "USA"
+  },
+  {
+    "id": 20,
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "year": 1978,
+    "genre": "Disco",
+    "album": "Love Tracks",
+    "country": "USA"
+  },
+  {
+    "id": 21,
+    "title": "Dancing Queen",
+    "artist": "ABBA",
+    "year": 1976,
+    "genre": "Pop",
+    "album": "Arrival",
+    "country": "Svédország"
+  },
+  {
+    "id": 22,
+    "title": "Africa",
+    "artist": "Toto",
+    "year": 1982,
+    "genre": "Soft rock",
+    "album": "Toto IV",
+    "country": "USA"
+  },
+  {
+    "id": 23,
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "year": 1985,
+    "genre": "Synth-pop",
+    "album": "Hunting High and Low",
+    "country": "Norvégia"
+  },
+  {
+    "id": 24,
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "year": 1981,
+    "genre": "Rock",
+    "album": "Escape",
+    "country": "USA"
+  },
+  {
+    "id": 25,
+    "title": "Livin' on a Prayer",
+    "artist": "Bon Jovi",
+    "year": 1986,
+    "genre": "Rock",
+    "album": "Slippery When Wet",
+    "country": "USA"
+  },
+  {
+    "id": 26,
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "year": 1983,
+    "genre": "Rock",
+    "album": "Synchronicity",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 27,
+    "title": "With or Without You",
+    "artist": "U2",
+    "year": 1987,
+    "genre": "Rock",
+    "album": "The Joshua Tree",
+    "country": "Írország"
+  },
+  {
+    "id": 28,
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "year": 1983,
+    "genre": "Synth-pop",
+    "album": "Sweet Dreams (Are Made of This)",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 29,
+    "title": "Girls Just Want to Have Fun",
+    "artist": "Cyndi Lauper",
+    "year": 1983,
+    "genre": "Pop",
+    "album": "She's So Unusual",
+    "country": "USA"
+  },
+  {
+    "id": 30,
+    "title": "Like a Prayer",
+    "artist": "Madonna",
+    "year": 1989,
+    "genre": "Pop",
+    "album": "Like a Prayer",
+    "country": "USA"
+  },
+  {
+    "id": 31,
+    "title": "Beat It",
+    "artist": "Michael Jackson",
+    "year": 1983,
+    "genre": "Pop rock",
+    "album": "Thriller",
+    "country": "USA"
+  },
+  {
+    "id": 32,
+    "title": "Another One Bites the Dust",
+    "artist": "Queen",
+    "year": 1980,
+    "genre": "Funk rock",
+    "album": "The Game",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 33,
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "year": 1977,
+    "genre": "Rock",
+    "album": "News of the World",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 34,
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "year": 1979,
+    "genre": "Rock",
+    "album": "Jazz",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 35,
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "year": 1995,
+    "genre": "Britpop",
+    "album": "(What's the Story) Morning Glory?",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 36,
+    "title": "Losing My Religion",
+    "artist": "R.E.M.",
+    "year": 1991,
+    "genre": "Alternatív rock",
+    "album": "Out of Time",
+    "country": "USA"
+  },
+  {
+    "id": 37,
+    "title": "Wannabe",
+    "artist": "Spice Girls",
+    "year": 1996,
+    "genre": "Pop",
+    "album": "Spice",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 38,
+    "title": "...Baby One More Time",
+    "artist": "Britney Spears",
+    "year": 1998,
+    "genre": "Pop",
+    "album": "...Baby One More Time",
+    "country": "USA"
+  },
+  {
+    "id": 39,
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "year": 1992,
+    "genre": "Pop / Soul",
+    "album": "The Bodyguard (filmzene)",
+    "country": "USA"
+  },
+  {
+    "id": 40,
+    "title": "My Heart Will Go On",
+    "artist": "Celine Dion",
+    "year": 1997,
+    "genre": "Pop",
+    "album": "Let's Talk About Love",
+    "country": "Kanada"
+  },
+  {
+    "id": 41,
+    "title": "Zombie",
+    "artist": "The Cranberries",
+    "year": 1994,
+    "genre": "Alternatív rock",
+    "album": "No Need to Argue",
+    "country": "Írország"
+  },
+  {
+    "id": 42,
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "year": 1991,
+    "genre": "Heavy metal",
+    "album": "Metallica",
+    "country": "USA"
+  },
+  {
+    "id": 43,
+    "title": "Creep",
+    "artist": "Radiohead",
+    "year": 1992,
+    "genre": "Alternatív rock",
+    "album": "Pablo Honey",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 44,
+    "title": "Smooth",
+    "artist": "Santana feat. Rob Thomas",
+    "year": 1999,
+    "genre": "Latin rock",
+    "album": "Supernatural",
+    "country": "USA"
+  },
+  {
+    "id": 45,
+    "title": "Blue (Da Ba Dee)",
+    "artist": "Eiffel 65",
+    "year": 1998,
+    "genre": "Eurodance",
+    "album": "Europop",
+    "country": "Olaszország"
+  },
+  {
+    "id": 46,
+    "title": "What Is Love",
+    "artist": "Haddaway",
+    "year": 1993,
+    "genre": "Eurodance",
+    "album": "The Album",
+    "country": "Németország"
+  },
+  {
+    "id": 47,
+    "title": "Rhythm Is a Dancer",
+    "artist": "Snap!",
+    "year": 1992,
+    "genre": "Eurodance",
+    "album": "The Madman's Return",
+    "country": "Németország"
+  },
+  {
+    "id": 48,
+    "title": "Vogue",
+    "artist": "Madonna",
+    "year": 1990,
+    "genre": "Dance-pop",
+    "album": "I'm Breathless",
+    "country": "USA"
+  },
+  {
+    "id": 49,
+    "title": "Crazy in Love",
+    "artist": "Beyoncé feat. Jay-Z",
+    "year": 2003,
+    "genre": "R&B",
+    "album": "Dangerously in Love",
+    "country": "USA"
+  },
+  {
+    "id": 50,
+    "title": "Hey Ya!",
+    "artist": "OutKast",
+    "year": 2003,
+    "genre": "Hip-hop / Funk",
+    "album": "Speakerboxxx/The Love Below",
+    "country": "USA"
+  },
+  {
+    "id": 51,
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "year": 2002,
+    "genre": "Hip-hop",
+    "album": "8 Mile (filmzene)",
+    "country": "USA"
+  },
+  {
+    "id": 52,
+    "title": "In da Club",
+    "artist": "50 Cent",
+    "year": 2003,
+    "genre": "Hip-hop",
+    "album": "Get Rich or Die Tryin'",
+    "country": "USA"
+  },
+  {
+    "id": 53,
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "year": 2003,
+    "genre": "Garage rock",
+    "album": "Elephant",
+    "country": "USA"
+  },
+  {
+    "id": 54,
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "year": 2003,
+    "genre": "Indie rock",
+    "album": "Hot Fuss",
+    "country": "USA"
+  },
+  {
+    "id": 55,
+    "title": "Toxic",
+    "artist": "Britney Spears",
+    "year": 2004,
+    "genre": "Pop",
+    "album": "In the Zone",
+    "country": "USA"
+  },
+  {
+    "id": 56,
+    "title": "Umbrella",
+    "artist": "Rihanna feat. Jay-Z",
+    "year": 2007,
+    "genre": "Pop / R&B",
+    "album": "Good Girl Gone Bad",
+    "country": "Barbados"
+  },
+  {
+    "id": 57,
+    "title": "Rehab",
+    "artist": "Amy Winehouse",
+    "year": 2006,
+    "genre": "Soul",
+    "album": "Back to Black",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 58,
+    "title": "Viva la Vida",
+    "artist": "Coldplay",
+    "year": 2008,
+    "genre": "Pop rock",
+    "album": "Viva la Vida or Death and All His Friends",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 59,
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "year": 2008,
+    "genre": "Pop",
+    "album": "The Fame",
+    "country": "USA"
+  },
+  {
+    "id": 60,
+    "title": "Single Ladies (Put a Ring on It)",
+    "artist": "Beyoncé",
+    "year": 2008,
+    "genre": "R&B",
+    "album": "I Am... Sasha Fierce",
+    "country": "USA"
+  },
+  {
+    "id": 61,
+    "title": "I Gotta Feeling",
+    "artist": "The Black Eyed Peas",
+    "year": 2009,
+    "genre": "Dance-pop",
+    "album": "The E.N.D.",
+    "country": "USA"
+  },
+  {
+    "id": 62,
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "year": 2010,
+    "genre": "Soul / Pop",
+    "album": "21",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 63,
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "year": 2011,
+    "genre": "Pop",
+    "album": "21",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 64,
+    "title": "Somebody That I Used to Know",
+    "artist": "Gotye feat. Kimbra",
+    "year": 2011,
+    "genre": "Indie pop",
+    "album": "Making Mirrors",
+    "country": "Ausztrália"
+  },
+  {
+    "id": 65,
+    "title": "Gangnam Style",
+    "artist": "PSY",
+    "year": 2012,
+    "genre": "K-pop",
+    "album": "Psy 6 (Six Rules), Part 1",
+    "country": "Dél-Korea"
+  },
+  {
+    "id": 66,
+    "title": "Get Lucky",
+    "artist": "Daft Punk feat. Pharrell Williams",
+    "year": 2013,
+    "genre": "Disco / Funk",
+    "album": "Random Access Memories",
+    "country": "Franciaország"
+  },
+  {
+    "id": 67,
+    "title": "Wake Me Up",
+    "artist": "Avicii",
+    "year": 2013,
+    "genre": "EDM",
+    "album": "True",
+    "country": "Svédország"
+  },
+  {
+    "id": 68,
+    "title": "Levels",
+    "artist": "Avicii",
+    "year": 2011,
+    "genre": "Progressive house",
+    "album": "Levels (kislemez)",
+    "country": "Svédország"
+  },
+  {
+    "id": 69,
+    "title": "Happy",
+    "artist": "Pharrell Williams",
+    "year": 2013,
+    "genre": "Soul / Pop",
+    "album": "Despicable Me 2 (filmzene)",
+    "country": "USA"
+  },
+  {
+    "id": 70,
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson feat. Bruno Mars",
+    "year": 2014,
+    "genre": "Funk",
+    "album": "Uptown Special",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 71,
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "genre": "Pop",
+    "album": "1989",
+    "country": "USA"
+  },
+  {
+    "id": 72,
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "Pop",
+    "album": "÷ (Divide)",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 73,
+    "title": "Despacito",
+    "artist": "Luis Fonsi feat. Daddy Yankee",
+    "year": 2017,
+    "genre": "Reggaeton",
+    "album": "Vida",
+    "country": "Puerto Rico"
+  },
+  {
+    "id": 74,
+    "title": "Old Town Road",
+    "artist": "Lil Nas X",
+    "year": 2018,
+    "genre": "Country rap",
+    "album": "7 (EP)",
+    "country": "USA"
+  },
+  {
+    "id": 75,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "year": 2019,
+    "genre": "Synth-pop",
+    "album": "After Hours",
+    "country": "Kanada"
+  },
+  {
+    "id": 76,
+    "title": "bad guy",
+    "artist": "Billie Eilish",
+    "year": 2019,
+    "genre": "Electropop",
+    "album": "When We All Fall Asleep, Where Do We Go?",
+    "country": "USA"
+  },
+  {
+    "id": 77,
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "year": 2020,
+    "genre": "Disco-pop",
+    "album": "Future Nostalgia",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 78,
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "genre": "Pop",
+    "album": "Sour",
+    "country": "USA"
+  },
+  {
+    "id": 79,
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "year": 2022,
+    "genre": "Synth-pop",
+    "album": "Harry's House",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 80,
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "year": 2023,
+    "genre": "Pop",
+    "album": "Endless Summer Vacation",
+    "country": "USA"
+  },
+  {
+    "id": 81,
+    "title": "Stayin' Alive",
+    "artist": "Bee Gees",
+    "year": 1977,
+    "genre": "Disco",
+    "album": "Saturday Night Fever (filmzene)",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 82,
+    "title": "Le Freak",
+    "artist": "Chic",
+    "year": 1978,
+    "genre": "Disco",
+    "album": "C'est Chic",
+    "country": "USA"
+  },
+  {
+    "id": 83,
+    "title": "September",
+    "artist": "Earth, Wind & Fire",
+    "year": 1978,
+    "genre": "Funk / Disco",
+    "album": "The Best of Earth, Wind & Fire, Vol. 1",
+    "country": "USA"
+  },
+  {
+    "id": 84,
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "year": 1979,
+    "genre": "Hard rock",
+    "album": "Highway to Hell",
+    "country": "Ausztrália"
+  },
+  {
+    "id": 85,
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "year": 1980,
+    "genre": "Hard rock",
+    "album": "Back in Black",
+    "country": "Ausztrália"
+  },
+  {
+    "id": 86,
+    "title": "Another Brick in the Wall (Part 2)",
+    "artist": "Pink Floyd",
+    "year": 1979,
+    "genre": "Progresszív rock",
+    "album": "The Wall",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 87,
+    "title": "Paint It Black",
+    "artist": "The Rolling Stones",
+    "year": 1966,
+    "genre": "Rock",
+    "album": "Aftermath",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 88,
+    "title": "The House of the Rising Sun",
+    "artist": "The Animals",
+    "year": 1964,
+    "genre": "Folk rock",
+    "album": "The Animals",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 89,
+    "title": "I Want to Hold Your Hand",
+    "artist": "The Beatles",
+    "year": 1963,
+    "genre": "Pop",
+    "album": "Meet the Beatles!",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 90,
+    "title": "Jailhouse Rock",
+    "artist": "Elvis Presley",
+    "year": 1957,
+    "genre": "Rock and roll",
+    "album": "Jailhouse Rock (EP)",
+    "country": "USA"
+  },
+  {
+    "id": 91,
+    "title": "Hound Dog",
+    "artist": "Elvis Presley",
+    "year": 1956,
+    "genre": "Rock and roll",
+    "album": "Hound Dog (kislemez)",
+    "country": "USA"
+  },
+  {
+    "id": 92,
+    "title": "Stand by Me",
+    "artist": "Ben E. King",
+    "year": 1961,
+    "genre": "Soul",
+    "album": "Don't Play That Song!",
+    "country": "USA"
+  },
+  {
+    "id": 93,
+    "title": "My Girl",
+    "artist": "The Temptations",
+    "year": 1964,
+    "genre": "Soul",
+    "album": "The Temptations Sing Smokey",
+    "country": "USA"
+  },
+  {
+    "id": 94,
+    "title": "(Sittin' On) The Dock of the Bay",
+    "artist": "Otis Redding",
+    "year": 1968,
+    "genre": "Soul",
+    "album": "The Dock of the Bay",
+    "country": "USA"
+  },
+  {
+    "id": 95,
+    "title": "Born to Run",
+    "artist": "Bruce Springsteen",
+    "year": 1975,
+    "genre": "Rock",
+    "album": "Born to Run",
+    "country": "USA"
+  },
+  {
+    "id": 96,
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "genre": "Soft rock",
+    "album": "Rumours",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 97,
+    "title": "\"Heroes\"",
+    "artist": "David Bowie",
+    "year": 1977,
+    "genre": "Art rock",
+    "album": "\"Heroes\"",
+    "country": "Egyesült Királyság"
+  },
+  {
+    "id": 98,
+    "title": "Like a Virgin",
+    "artist": "Madonna",
+    "year": 1984,
+    "genre": "Pop",
+    "album": "Like a Virgin",
+    "country": "USA"
+  },
+  {
+    "id": 99,
+    "title": "Smooth Criminal",
+    "artist": "Michael Jackson",
+    "year": 1988,
+    "genre": "Pop",
+    "album": "Bad",
+    "country": "USA"
+  },
+  {
+    "id": 100,
+    "title": "Bad Romance",
+    "artist": "Lady Gaga",
+    "year": 2009,
+    "genre": "Pop",
+    "album": "The Fame Monster",
+    "country": "USA"
+  }
+]
